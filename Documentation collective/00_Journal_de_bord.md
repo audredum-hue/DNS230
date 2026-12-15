@@ -1,11 +1,14 @@
 # Journal de documentation
 
+<img src="documentation_collective/03__gif/kanji.gif" width="100%">
+
 ## Sommaire
 
-- [Contextualisation](#-Contextualisation)
-- [Échéancier](#-echeancier)
-- [Entrées quotidiennes](#-entrées-quotidiennes)
-- [Sources & références](#-sources--références)
+- [Contextualisation](#contextualisation)
+- [Échéancier](#échéancier)
+- [Entrées quotidiennes](#entrées-quotidiennes)
+- [Sources & références](#sources--références)
+- [Journal des modifications](#journal-des-modifications)
 
 ## Contextualisation
 
@@ -15,13 +18,17 @@
 
 **Interaction :** *Avec sa présence et ses gestes, l’utilisateur perturbe l’environnement autour de lui, affectant les comportements et la lumière de nos kanjis*
 
+[Diagramme](https://github.com/Jadoooooou/DSN230_Prototypage/blob/9cda81174c7a6ee9e832cc5a1fe44938c2f95130/projet_final/01_Diagramme.md)
+
 **Choix techniques et matériels :** *Notre idée de départ était de faire un contact avec les kanjis pour une plus illustrer à quel point un écosystème peut être fragile* 
 
 *Pour le matériel, nous nous sommes inspiré de références existantes, et nous cherchions un corps qui pouvait être mou.* 
 
-**Membres :** *[Audréane Dumais](https://github.com/audredum-hue/DNS230.git), responsable visuel, [Élody Lamoureux](lien), responsable assemblage, [Jade Hébert](https://github.com/Jadoooooou/DSN230_Prototypage/tree/main/projet_final), responsable à la coordination et documentation, et [Justin Soulard](lien), responsable technique et informatique*
+<div align="center">
+<img src="documentation_collective/01__images/equipe.JPG" width="60%">
+</div>
 
-[Diagramme](https://github.com/Jadoooooou/DSN230_Prototypage/blob/9cda81174c7a6ee9e832cc5a1fe44938c2f95130/projet_final/01_Diagramme.md)
+**Membres :** *[Audréane Dumais](https://github.com/audredum-hue/DNS230.git), responsable visuel, [Élody Lamoureux](lien), responsable assemblage, [Jade Hébert](https://github.com/Jadoooooou/DSN230_Prototypage/tree/main/projet_final), responsable à la coordination et documentation, et [Justin Soulard](lien), responsable technique et informatique*
 
 ## Échéancier
 
@@ -131,9 +138,11 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 
 <details>
 <summary>📎 Pièces jointes & captures</summary>
-<img src="documentation_collective/01__images/code_couleurs.png">
-![démo](documentation_collective/03__gif/prototypage_02.gif)
-
+<div>
+ 
+ ![démo](documentation_collective/03__gif/prototypage_02.gif)
+ <img src="documentation_collective/01__images/code_couleurs.png" width="50%">
+</div>
 </details>
 </details>
 
@@ -168,6 +177,7 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 
 <img src="documentation_collective/01__images/prototype1.jpg" width="40%">
 <img src="documentation_collective/01__images/prototype2.jpg" width="40%">
+
 ![démo](documentation_collective/03__gif/prototypage_03.gif)
 
 </details>
@@ -221,7 +231,25 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 - Support à projecteur
 - Décoration de l'environnement  
 
+![démo](documentation_collective/03__gif/prototypage_05.gif)
+
 </details>
+
+---
+
+### 12-10 — *Exposition*   
+<details>
+<summary>Entrée</summary>
+
+#### Ce qui a été fait
+- Installation et réglages du projecteur
+- Arrangement du câblage et connexions
+- Finition des Kanji
+- Installation finale
+- Mise en place du cartel
+
+![démo](documentation_collective/03__gif/prototypage_06.gif)
+
 </details>
 
 ---
@@ -248,7 +276,7 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 
 <div align="center">
 
-*Dernière modification : `2026-12-10`*
+*Dernière modification : `2026-12-15`*
 
 </div>
 
